@@ -1,0 +1,13 @@
+=== MEDIAS DE LOS ALUMNOS ===
+Ana -> 8,20
+Luis -> 4,90
+María -> 9,10
+Juan -> 7,15
+
+=== ALUMNOS APROBADOS ===
+Ana
+María
+Juan
+
+=== MEJOR ALUMNO ===
+María -> 9,10
